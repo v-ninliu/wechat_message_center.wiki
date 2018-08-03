@@ -1,7 +1,8 @@
 WeChat Message Center is a web service which provides a set of APIs to accomplish   following tasks:
 
-### 1. Prepare messages to be sent and save thems in database.
-### 2. Send messages by using these saved messages.
+**1. Prepare messages to be sent and save thems in database.**
+
+**2. Send messages by using these saved messages.**
 
 It support a big range of message types. It can be for WeChat Official Account, WeChat work account, or Mini App. 
 
@@ -42,8 +43,9 @@ In this way, if the message record is modified or replaced, the message you send
 
 微信消息中心是一个Web服务，它提供了一组API来完成以下任务：
 
-### 1.准备要发送的消息并将其保存在数据库中
-### 2.使用这些保存消息记录发送消息。
+**1.准备要发送的消息并将其保存在数据库中**
+
+**2.使用这些保存消息记录发送消息**
 
 它支持多种消息类型。 它可以用于微信官方账号，微信工作账号或小程序。
 
