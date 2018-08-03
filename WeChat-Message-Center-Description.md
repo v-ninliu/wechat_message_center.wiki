@@ -45,7 +45,7 @@ In this way, if the message record is modified or replaced, the message you send
 
 作为应用程序开发人员，您不必担心邮件的内容和布局。您只需提供运行时值。
 
-例如，要发送预订成功消息，您只需致电：
+例如，要发送预订成功消息，您只需执行：
 
 POST:
 http://[base_url]/message/send
