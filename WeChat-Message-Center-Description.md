@@ -15,11 +15,13 @@ For example, for sending a booking successful message, you just need to call:
 POST:
 http://[base_url]/message/send
 
+```json
 {
-"name" : "[name of message record]",
-"toUser": "[openId]",
-"parameters": "[list of key-value pairs]"
+   "name" : "[name of message record]",
+   "toUser": "[openId]",
+   "parameters": "[list of key-value pairs]"
 }
+```
 
 where [list of key-value pairs] takes the form:
 
