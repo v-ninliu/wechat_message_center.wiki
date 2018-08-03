@@ -23,7 +23,7 @@ http://[base_url]/message/send
 }
 ```
 
-where:
+### where:
 
 [list of key-value pairs] takes the form:
 
@@ -35,26 +35,28 @@ In this way, if the message record is modified or replaced, the message you send
 
 微信消息中心是一个Web服务，它提供了一组API来完成以下任务：
 
-1.准备要发送的消息并将其保存在数据库中。
+## 1.准备要发送的消息并将其保存在数据库中。
 
 作为商务经理或管理团队成员，您将准备不同用途的消息，例如预订成功消息，付款成功消息，登记提醒，今日最佳酒店优惠。您将预览这些消息并将其保存到数据库中。您将为每条消息记录设置一个唯一的名称。
 
 您有API来创建，更新和删除记录。您可以按ID或按名称查找记录。
 
-2.使用这些保存消息记录发送消息。
+## 2.使用这些保存消息记录发送消息。
 
 作为应用程序开发人员，您不必担心邮件的内容和布局。您只需提供运行时值。
 
 例如，要发送预订成功消息，您只需致电：
 
-POST：
-HTTP：// [BASE_URL] /消息/发送
+POST:
+http://[base_url]/message/send
 
+```json
 {
-“name”：“[消息记录的名称]”，
-“toUser”：“[openId]”，
-“parameters”：“[键值对列表]”
+   "name" : "[name of message record]",
+   "toUser": "[openId]",
+   "parameters": "[list of key-value pairs]"
 }
+```
 
 其中[键值对列表]采用以下形式：
 
