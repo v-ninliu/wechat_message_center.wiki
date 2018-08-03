@@ -8,7 +8,7 @@ A message record can have key-value pairs and placeholders, which will be replac
 
 You have APIs to create, update, and delete a record. You can find a record by id or by name.
 
-## 2. Send messages by using these save message records.
+## 2. Send messages by using these saved messages.
 
 As an application developper, you will not be worried about the content and layout of the message. You just need to provide run-time values. 
 
