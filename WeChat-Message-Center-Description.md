@@ -57,7 +57,7 @@ In this way, if the message record is modified or replaced, the message you send
 
 您有API来创建，更新和删除记录。您可以按ID或按名称查找记录。
 
-## 2.使用这些保存消息记录发送消息。
+## 2.使用这些已保存好的消息记录来发送消息。
 
 作为应用程序开发人员，您不必担心邮件的内容和布局。您只需提供运行时值。
 
