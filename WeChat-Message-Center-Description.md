@@ -74,8 +74,8 @@ http://[base_url]/message/send
 }
 ```
 
-其中[键值对列表]采用以下形式：
+其中[list of key-value pairs]采用以下形式：
 
 HOTEL_NAME === OYO8823 &&& HOTEL_PRICE === 258 &&& BOOKING_ID === 5566
 
-这样，如果修改或替换了消息记录，您发送的消息也将被修改
+这样，如果修改或替换了消息记录，您发送的消息也将随之被修改
